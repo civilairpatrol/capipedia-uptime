@@ -4,17 +4,17 @@
     "url": "https://capipedia.cap.gov/wiki/Main_Page",
     "icon": "https://icons.duckduckgo.com/ip3/capipedia.cap.gov.ico",
     "slug": "ca-pipedia",
-    "status": "down",
+    "status": "up",
     "uptime": "99.23%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "97.82%",
-    "time": 4926,
-    "timeDay": 1800,
-    "timeWeek": 21241,
-    "timeMonth": 14576,
-    "timeYear": 4407,
+    "time": 4924,
+    "timeDay": 2097,
+    "timeWeek": 20004,
+    "timeMonth": 14339,
+    "timeYear": 4406,
     "dailyMinutesDown": {
       "2026-01-02": 392,
       "2026-01-03": 597,
@@ -55,7 +55,7 @@
       "2026-09-18": 31,
       "2026-10-31": 22,
       "2026-11-13": 273,
-      "2026-12-23": 0
+      "2026-12-23": 7
     }
   }
 ]
