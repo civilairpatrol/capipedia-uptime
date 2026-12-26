@@ -6,17 +6,17 @@
     "slug": "ca-pipedia",
     "status": "up",
     "uptime": "99.23%",
-    "uptimeDay": "98.97%",
-    "uptimeWeek": "99.51%",
-    "uptimeMonth": "99.89%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.65%",
+    "uptimeMonth": "99.92%",
     "uptimeYear": "97.82%",
-    "time": 4403,
-    "timeDay": 1804,
-    "timeWeek": 3604,
-    "timeMonth": 7035,
-    "timeYear": 4525,
+    "time": 4380,
+    "timeDay": 1953,
+    "timeWeek": 3362,
+    "timeMonth": 7040,
+    "timeYear": 4538,
     "dailyMinutesDown": {
-      "2026-01-02": 344,
+      "2026-01-02": 361,
       "2026-01-03": 597,
       "2026-01-04": 750,
       "2026-01-05": 448,
@@ -55,8 +55,7 @@
       "2026-09-18": 31,
       "2026-10-31": 22,
       "2026-11-13": 273,
-      "2026-12-24": 35,
-      "2026-12-25": 15
+      "2026-12-24": 35
     }
   }
 ]
