@@ -1,7 +1,7 @@
 url: https://capipedia.cap.gov/wiki/Main_Page
-status: up
-code: 200
-responseTime: 1912
-lastUpdated: 2026-12-28T01:47:24.150Z
+status: down
+code: 429
+responseTime: 204
+lastUpdated: 2026-12-28T13:51:13.069Z
 startTime: 2024-02-24T23:37:47.646Z
 generator: Upptime <https://github.com/upptime/upptime>
